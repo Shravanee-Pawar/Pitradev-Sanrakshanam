@@ -23,7 +23,7 @@ from dabs import DabDetector, ELBOW, SHOULDER, WRIST
 
 MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/pose_landmarker/"
              "pose_landmarker_full/float16/1/pose_landmarker_full.task")
-SOUND_FILE = Path(r"C:\Users\Shahu\Downloads\expecto-patronum-harry-potter.mp3")
+SOUND_FILE = FOLDER / "expecto-patronum-harry-potter.mp3"
 OVERLAY_FILE = Path(r"C:\Users\Shahu\Downloads\download (3).jpg")
 WINDOW = "Expecto Patronum"
 
