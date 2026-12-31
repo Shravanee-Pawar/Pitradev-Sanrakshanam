@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.task
+models/*.download
+.DS_Store
+exports/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+sounds/
+*.mp3
+*.wav
